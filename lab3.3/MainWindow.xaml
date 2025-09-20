@@ -1,0 +1,15 @@
+﻿<Window x:Class="PulsarDemo.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Height="400" Width="400" WindowStartupLocation="CenterScreen">
+    <Grid Background="White">
+        <Ellipse Width="200" Height="200">
+            <Ellipse.Fill>
+                <RadialGradientBrush x:Name="pulsarBrush" GradientOrigin="0.5,0.5" Center="0.5,0.5" RadiusX="0.5" RadiusY="0.5">
+                    <GradientStop x:Name="innerColor" Color="Red" Offset="0" />
+                    <GradientStop x:Name="outerColor" Color="Yellow" Offset="1" />
+                </RadialGradientBrush>
+            </Ellipse.Fill>
+        </Ellipse>
+    </Grid>
+</Window>
